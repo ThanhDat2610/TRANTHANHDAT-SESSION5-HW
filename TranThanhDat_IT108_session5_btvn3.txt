@@ -1,0 +1,6 @@
+Giao thức : Mục đích sử dụng       | Ưu điểm                       | Nhược điểm
+HTTP      : Truy cập web thường    | Nhanh, đơn giản               | Không bảo mật
+HTTPS     : Web bảo mật            | Mã hóa dữ liệu, an toàn       | Tốc độ chậm hơn, cần SSL
+TCP/IP    : Truyền dữ liệu Internet| Ổn định, đáng tin cậy         | Phức tạp, nặng tài nguyên
+FTP       : Gửi/nhận tệp           | Truyền file lớn, dễ dùng      | Kém an toàn nếu không mã hóa
+DNS       : Đổi tên miền thành IP  | Dễ nhớ, truy cập nhanh        | Có thể bị giả mạo

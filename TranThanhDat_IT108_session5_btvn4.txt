@@ -1,0 +1,5 @@
+| Trình duyệt | Hiệu suất          | Tính năng nổi bật                  | Bảo mật & quyền riêng tư          
+| Chrome      | Nhanh, ổn định     | Đồng bộ Google, nhiều extension    | Tốt, nhưng thu thập dữ liệu |
+| Firefox     | Nhẹ, mượt          | Tùy chỉnh cao, chặn theo dõi       | Rất tốt, riêng tư cao             |
+| Edge        | Tốt, tiết kiệm pin | Tích hợp Windows, hỗ trợ extension | Tốt, cải thiện dần                |
+| Safari      | Mượt trên Mac/iOS  | Tối ưu hệ sinh thái Apple          | Cao, chặn theo dõi mặc định       |

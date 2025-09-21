@@ -1,0 +1,13 @@
+Router giúp kết nối mạng nhà hoặc văn phòng với Internet, chia sẻ địa chỉ IP và điều phối dữ liệu.
+
+Switch nối các máy tính trong mạng nội bộ, dựa trên địa chỉ MAC để chuyển dữ liệu nhanh chóng.
+
+Modem chuyển tín hiệu số thành analog và ngược lại, giúp kết nối Internet qua dây điện thoại hoặc cáp.
+
+Wifi phát sóng không dây, cho phép điện thoại, laptop kết nối mạng mà không cần dây cáp.
+
+Router kết nối các mạng khác nhau, còn switch chỉ làm việc trong mạng nội bộ.
+
+Modem thường dùng trong nhà để lấy Internet, router quản lý mạng trong văn phòng.
+
+Wifi tiện lợi, nhiều thiết bị cùng kết nối, lại có bảo mật bảo vệ.

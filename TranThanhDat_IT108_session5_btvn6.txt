@@ -1,0 +1,9 @@
+1 Router – để kết nối mạng nội bộ với Internet.
+
+1 Switch (8 cổng trở lên) – để kết nối các thiết bị nội bộ với nhau.
+
+5 Máy tính để bàn/laptop – kết nối vào switch (qua dây mạng hoặc Wi-Fi nếu có).
+
+1 Máy chủ (Server) – quản lý dữ liệu, ứng dụng dùng chung.
+
+1 Máy in + 1 Máy photocopy – có thể kết nối qua mạng LAN hoặc Wi-Fi.

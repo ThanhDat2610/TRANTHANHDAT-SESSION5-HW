@@ -1,0 +1,9 @@
+Mạng LAN (Local Area Network): là mạng cục bộ, phạm vi nhỏ (trong phòng, tòa nhà), tốc độ cao (100 Mbps – 10 Gbps), chi phí thấp. Ứng dụng: văn phòng, trường học.
+
+Mạng MAN (Metropolitan Area Network): là mạng đô thị, phạm vi trung bình (trong thành phố), tốc độ trung bình đến cao, chi phí cao hơn LAN. Ứng dụng: kết nối chi nhánh trong thành phố.
+
+Mạng WAN (Wide Area Network): là mạng diện rộng, phạm vi toàn quốc hoặc toàn cầu, tốc độ thấp hơn LAN/MAN, chi phí rất cao. Ứng dụng: Internet, mạng giữa các quốc gia.
+
+Tương đồng: Cả 3 loại mạng đều kết nối và chia sẻ dữ liệu giữa các thiết bị.
+
+Khác biệt: LAN có phạm vi nhỏ, tốc độ cao, chi phí thấp. MAN lớn hơn LAN, tốc độ vừa, chi phí trung bình. WAN lớn nhất, tốc độ thường thấp hơn và chi phí cao nhất.
